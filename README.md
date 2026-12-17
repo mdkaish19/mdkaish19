@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Md Kaish</h1>
-<h3 align="center">A passionate full-stack web developer/SQL Developer from India</h3>
+<h3 align="center">A passionate Full-stack Web Developer/SQL Developer from India</h3>
 
 
 <p align="left"> <a href="https://twitter.com/md_kaish19" target="blank"><img src="https://img.shields.io/twitter/follow/md_kaish19?logo=twitter&style=for-the-badge" alt="md_kaish19" /></a> </p>
@@ -22,7 +22,7 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://twitter.com/md_kaish19" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="md_kaish19" height="30" width="40" /></a>
+<a href="https://instagram.com/md_kaish19" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="md_kaish19" height="30" width="40" /></a>
 <a href="https://linkedin.com/in/md-kaish-b9960a165" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="md-kaish-b9960a165" height="30" width="40" /></a>
 <a href="https://stackoverflow.com/users/mdkaish" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="mdkaish" height="30" width="40" /></a>
 <a href="https://fb.com/mdkaish19" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="mdkaish19" height="30" width="40" /></a>
